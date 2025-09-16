@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend+Giga:wght@100..900&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+  <style>
+    body, html {
+        background-color: rgb(59, 2, 2);
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    .hero img {
+      width: 100px;
+      position: absolute;
+      left:10px;
+      top:5px;
+    }
+    .bebas-neue-regular {
+      font-family: "Bebas Neue", sans-serif;
+      font-weight: 800;
+      font-size:60px;
+      color:rgb(0, 0, 0);
+      margin-right:20px;
+      text-shadow: 8px 8px 10px rgba(255, 255, 255, 0.7);
+    }
+    /* button styles */
+    .button{
+      background-color: rgb(207, 18, 18);
+      height:50px;
+      width:300px;
+      border-color:rgb(137, 16, 16);
+      border-width:5px;
+      text-fill-color: rgb(24, 24, 109);
+      font-family:"bebas-nueue",sans-serif;
+      font-weight:800;
+      font-size:20px;
+      margin-right:40px;
+      margin-bottom: 15px; 
+    }
+    .button-96283:hover{
+      background-image: url('assets/4mC9zh.jpg');
+    background-size: cover;  
+    background-position: center;
+    width: 300px; 
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-120703:hover{
+      background-image: url('assets/amazing-spider-man-spider-man-the-avengers-wallpaper-preview.jpg');
+      background-size: cover; 
+    background-position: center;
+    width: 300px; 
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-199999:hover{
+      background-image: url('assets/original-066f9bc9e524a5dca2600246244560b7.webp');
+      background-size: cover; 
+    background-position: center;
+    width: 300px;  
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-1610B:hover{
+      background-image: url('assets/11476.png');
+      background-size: cover;   
+    background-position: center;
+    width: 300px;  
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-138:hover{
+      background-image: url('assets/Hobie-Brown-PC-Wallpaper.jpg');
+      background-size: cover; 
+    background-position: center;
+    width: 300px; 
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-90214:hover{
+      background-image: url('assets/spider-man-noir-spider-verse.avif');
+      background-size: cover;  
+    background-position: center;
+    width: 300px; 
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+    .button-hero:hover{
+      background-image: url('assets/81F2116cWJL._UF894,1000_QL80_.jpg');
+      background-size: cover;  
+    background-position: center;
+    width: 300px; 
+    height: 50px; 
+      cursor: pointer;
+      transform: scale(1.1);
+      transition: transform 0.6s ease-in-out;
+      color: white;
+      text-shadow: 4px 4px 8px rgba(166, 0, 0, 0.7);
+    }
+
+    .button-container {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      position: absolute;
+      top: 50%;
+      right: 40px;
+      transform: translateY(-50%);
+    }
+    .lexend-giga-400{
+  font-family: "Lexend Giga", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.section {
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 3rem;
+      text-shadow: 4px 4px 8px rgba(0,0,0,0.7);
+      position: relative;
+      padding: 20px;
+      text-align:center;
+    }
+    .overlay-logo {
+  position: absolute;
+  right:40px;
+  margin-top: 2px;
+  width:450px;
+  height:250px;
+  top:2px;
+}
+    #hero{background-image:url('assets/81F2116cWJL._UF894,1000_QL80_.jpg');}
+     #earth-96283 { background-image: url('assets/spider-man-tobey-maguire-movies-superhero-wallpaper-preview.jpg'); }
+    #earth-120703 { background-image: url('assets/HD-wallpaper-the-amazing-spider-man-2-spider-p-amazing-spider-amazing-spiderman-movie-spiderman.jpg'); }
+    #earth-199999 { background-image: url('assets/tom_holland_spider_man_hd_spider_man_no_way_home.jpg'); }
+    #earth-1610B { background-image: url('assets/HD-wallpaper-milesmorales-spiderman-across-the-spiderverse-spider-man-across-the-spider-verse-spiderman-miles-morales-superheroes-2023-movies-movies-poster.jpg'); }
+    #earth-138 { background-image: url('assets/1316580.jpeg'); }
+    #earth-90214 { background-image: url('assets/1095258.jpg'); }
+    .hero-title {
+  position: absolute;
+  right: 40px;         
+  bottom: 70%;
+  transform: translateY(-50%);
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 800;
+  font-size: 60px;
+  color: black;
+  text-shadow: 8px 8px 10px rgba(255, 255, 255, 0.7);
+  margin: 0;
+  z-index: 6;
+}
+.section h1{
+  font-size: 15px;
+  left:40px;
+  text-align:left;
+}
+.about-box {
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      max-width: 400px;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-family: "Lexend Giga", sans-serif;
+      font-size: 16px;
+      line-height: 1.4;
+      color: #fff;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <section id="hero" class="bebas-nueue-regular section">
+  <!-- overlay image -->
+  <img src="assets/spiderman-logo-iconic-spider-man-logo-5pY2MDM8_t-removebg-preview.png" 
+       alt="Spider-Man Logo" 
+       class="overlay-logo">
+
+    <!-- buttons wrapped in container -->
+    <div class="button-container">
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </div>
+</section>
+  <section id="earth-96283" class="section">
+    <div class="about-box">
+      <h6 style="font-size:large">EARTH-96283</h6>
+      Tobey Maguire’s Spider-Man is the original cinematic Peter Parker, 
+      appearing in Sam Raimi’s trilogy. His journey explored responsibility, sacrifice, 
+      and the struggles of balancing life as both Peter Parker and Spider-Man.
+    </div>
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </section>
+
+  <section id="earth-120703" class="section">
+     <div class="about-box">
+      <h6 style="font-size:large">EARTH-120703</h6>
+      Andrew Garfield’s Spider-Man brought a modern, emotional take on Peter Parker 
+      in *The Amazing Spider-Man* films. His version emphasized intelligence, 
+      raw emotion, and a unique chemistry with Gwen Stacy.
+    </div>
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </section>
+
+  <section id="earth-199999" class="section">
+    <div class="about-box">
+       <h6 style="font-size:large">EARTH-199999</h6>
+      Tom Holland’s Spider-Man is part of the Marvel Cinematic Universe (MCU). 
+      This version balances youthful humor with high-stakes adventures, 
+      working alongside heroes like Iron Man, Doctor Strange, and the Avengers.
+    </div>
+   
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </section>
+
+  <section id="earth-1610B" class="section">
+    <div class="about-box">
+      <h6 style="font-size:large">EARTH-1610B</h6>
+      Miles Morales from *Into the Spider-Verse* and *Across the Spider-Verse* 
+      represents a fresh and diverse take on Spider-Man. With his own powers 
+      like invisibility and electric venom blasts, Miles has become a fan favorite.
+    </div>
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </section>
+
+  <section id="earth-138" class="section">
+    <div class="about-box">
+      <h6 style="font-size:large">EARTH-138</h6>
+      Hobie Brown, also known as Spider-Punk, comes from a rebellious universe. 
+      With his punk rock style and guitar as a weapon, he fights fascism and 
+      injustice with attitude and flair.
+    </div>
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-90214" class="button button-90214">[EARTH-90214]</a>
+    </div>
+  </section>
+
+  <section id="earth-90214" class="section">
+    <div class="about-box">
+      <h6 style="font-size:large">EARTH-90214</h6>
+      Spider-Man Noir exists in a gritty, 1930s-inspired universe. 
+      Dressed in black and white, he investigates crime like a detective, 
+      fighting injustice in a darker, more serious setting.
+    </div>
+    <div class="button-container">
+      <a href="#hero" class="button button-hero">BACK TO HOME</a>
+      <a href="#earth-96283" class="button button-96283">[EARTH-96283]</a>
+      <a href="#earth-120703" class="button button-120703">[EARTH-120703]</a>
+      <a href="#earth-199999" class="button button-199999">[EARTH-199999]</a>
+      <a href="#earth-1610B" class="button button-1610B">[EARTH-1610B]</a>
+      <a href="#earth-138" class="button button-138">[EARTH-138]</a>
+    </div>
+  </section>
+</body>
+</html>
